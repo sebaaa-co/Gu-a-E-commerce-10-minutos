@@ -1,0 +1,9 @@
+ACTUALIZAR GUÍA E-COMMERCE EN GITHUB PAGES
+
+1. Abre: https://github.com/sebaaa-co/Gu-a-E-commerce-10-minutos
+2. En Add file > Upload files, sube estos CINCO archivos, sin crear carpeta: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png. No subas el ZIP completo.
+3. Reemplaza los archivos existentes (GitHub permite actualizar vía Commit changes). Si GitHub no ofrece reemplazar por Upload files, abre el archivo en el repositorio > lápiz/Edit file y reemplázalo, o usa la opción de subir desde tu computador.
+4. Confirma Commit changes. GitHub Pages publicará la nueva versión desde main / (root), si ya lo configuraste.
+5. Abre la URL en Safari y actualiza la página. Si el ícono del inicio aún muestra una versión antigua, cierra la app, vuelve a cargar el sitio en Safari y vuelve a añadir a pantalla de inicio si fuera necesario.
+
+La versión actual tiene 11 pantallas, subtítulos EXACTOS del R Markdown final y 30 preguntas de defensa.
